@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "FLEX COVER",
+      "price": 499,
+      "image": "/assets/product1.png",
+      "description": "Premium leather cover",
+      "category": "phone Case",
+      "originalPrice": "999"
+    },
+    {
+      "id": 2,
+      "name": "MAGSAFE WALLET",
+      "price": 129,
+      "image": "/assets/product2.png",
+      "description": "Magnetic wallet",
+      "category": "MAGSAFE WALLET"
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "name": "FLEX COVER",
+      "image": "/assets/product1.png"
+    },
+    {
+      "id": 2,
+      "name": "MAGSAFE WALLET",
+      "image": "/assets/product2.png"
+    },
+    {
+      "id": 1776541511535,
+      "name": "",
+      "price": "",
+      "description": "",
+      "image": "/uploads/1776541509588-phone_case_selecon-removebg-preview.png",
+      "category": "",
+      "video": "",
+      "role": ""
+    }
+  ],
+  "orders": [
+    {
+      "id": 1776510872728,
+      "customerName": "sanan",
+      "email": "sana@gmail.com",
+      "phone": "12345678",
+      "address": "asdfdxfvdcsfdsa",
+      "items": [
+        {
+          "id": 1,
+          "name": "FLEX COVER",
+          "price": 499,
+          "image": "/assets/product1.png",
+          "description": "Premium leather cover",
+          "category": "phone Case",
+          "originalPrice": "999",
+          "_score": 100,
+          "cartId": 1776510855335
+        }
+      ],
+      "totalPrice": 499,
+      "paymentMethod": "Bank",
+      "status": "pending",
+      "created_at": "2026-04-18T11:14:32.728Z"
+    }
+  ],
+  "settings": {
+    "cashOnDelivery": true,
+    "bankTransfer": true,
+    "showOffers": true,
+    "bankDetails": ""
+  },
+  "categories": [
+    {
+      "id": 1776356150852,
+      "name": "phone Case",
+      "price": "",
+      "description": "",
+      "image": "/uploads/1776359621540-WhatsApp-Image-2026-04-14-at-9.22.47-PM-(1).jpeg",
+      "category": ""
+    },
+    {
+      "id": 1776359358539,
+      "name": "MAGSAFE WALLET",
+      "price": "",
+      "description": "",
+      "image": "/uploads/1776359337890-WhatsApp-Image-2026-04-14-at-9.22.47-PM.jpeg",
+      "category": ""
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1776361474554,
+      "name": "hashim khan",
+      "price": "",
+      "description": "",
+      "image": "/uploads/1776361466749-WhatsApp-Image-2026-03-27-at-4.57.52-PM.jpeg",
+      "category": "",
+      "video": "/uploads/1776361472050-WhatsApp-Video-2026-03-27-at-4.58.04-PM-(1).mp4",
+      "role": "tech"
+    }
+  ],
+  "users": [
+    {
+      "id": 1776456351349,
+      "email": "sanan@gmail.com",
+      "password": "flexora.123"
+    }
+  ]
+}
